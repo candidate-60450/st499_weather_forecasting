@@ -1,0 +1,13 @@
+env/
+venv/
+.env/
+.venv/
+dissertation_env/
+/dissertation_env_313/
+/.python-runtime/
+
+weather_data_*/
+__pycache__
+/benchmark_data/
+results/
+.vscode/

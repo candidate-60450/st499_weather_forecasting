@@ -1,0 +1,15 @@
+arch==8.0.0
+cdsapi==0.7.7
+dask==2026.11.0
+dynamical-catalog==1.1.1
+icechunk==2.4.1
+matplotlib==3.10.7
+netCDF4==1.7.3
+numba==0.68.0
+numpy==2.2.6
+pandas==2.3.3
+requests==2.32.5
+scipy==1.15.3
+statsmodels==0.14.6
+xarray==2025.6.1
+zarr==3.4.2
